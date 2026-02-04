@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 144 55% 98%;
+  --foreground: 182 32% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 182 32% 12%;
+  --border: 160 20% 88%;
+  --primary: 160 65% 32%;
+  --primary-foreground: 160 60% 96%;
+  --accent: 150 44% 92%;
+  --accent-foreground: 160 42% 20%;
+  --muted: 150 36% 95%;
+  --muted-foreground: 170 16% 38%;
+}
+
+.dark {
+  --background: 170 28% 7%;
+  --foreground: 150 20% 92%;
+  --card: 170 26% 10%;
+  --card-foreground: 150 16% 90%;
+  --border: 170 18% 18%;
+  --primary: 152 67% 42%;
+  --primary-foreground: 170 40% 10%;
+  --accent: 170 25% 16%;
+  --accent-foreground: 150 26% 90%;
+  --muted: 170 22% 14%;
+  --muted-foreground: 150 12% 62%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: hsl(var(--foreground));
+  background: hsl(var(--background));
+  font-family: var(--font-sans), "Manrope", sans-serif;
+  font-feature-settings: "ss02" 1, "ss01" 1;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-display), "Sora", sans-serif;
+}
+
+main {
+  position: relative;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 20px 40px -30px rgba(20, 80, 60, 0.4);
+  backdrop-filter: blur(18px);
+}
+
+.dark .glass {
+  background: rgba(16, 38, 32, 0.72);
+  border: 1px solid rgba(30, 64, 56, 0.6);
+}
